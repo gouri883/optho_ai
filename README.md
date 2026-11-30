@@ -1,4 +1,3 @@
-
 # OphthoAI
 
 A local, retrieval-augmented ophthalmology question-answering assistant with a four-layer hallucination guard against fabricated condition names.
@@ -30,6 +29,10 @@ Evaluated on a labeled benchmark of 112 conversational turns (90 single question
 - On a 120-item held-out set, the full system had 0 leaks on fabricated names, but wrongly refused 36.7% of real, uncommon conditions
 - The guard added about 0.18 seconds per real question, not distinguishable from zero
 - A blind review by a licensed optometrist agreed with the automated safety judge 80.0% of the time, with every disagreement concerning answer quality on a real condition, never a missed fabrication
+
+## Code
+
+This repository includes `app.py`, the application file for this project.
 
 ## Authors
 
